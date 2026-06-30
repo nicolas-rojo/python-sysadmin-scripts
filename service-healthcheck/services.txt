@@ -1,0 +1,8 @@
+# Services expected to be running on a ClusterUY-style compute/login node.
+# One unit name per line. Lines starting with '#' are ignored.
+sshd
+slurmd
+nfs-client.target
+node_exporter
+chronyd
+cron
